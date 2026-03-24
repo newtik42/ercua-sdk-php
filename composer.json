@@ -14,8 +14,10 @@
         }
     ],
     "minimum-stability": "stable",
-    "require": {
+    "require": {        
+        "php":"^7.2",
         "psr/log": "^1.1",
-        "psr/http-client": "^1.0"
+        "psr/http-client": "^1.0",
+        "guzzlehttp/guzzle": "^7.10"
     }
 }
